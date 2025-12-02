@@ -16,13 +16,10 @@ family = "Terminus"
 style = "Italic"
 [colors.primary]
 background = "0x000000"
-foreground = "0xE5E5E5"   # soft light grey, very 90s terminal
-
+foreground = "0xE5E5E5"   
 [colors.cursor]
 cursor = "0xFFFFFF"
 text = "0x000000"
-
-# NORMAL (muted, old-school terminal tones)
 [colors.normal]
 black   = "0x000000"
 red     = "0xB04A4A"
@@ -32,8 +29,6 @@ blue    = "0x4A6EB0"
 magenta = "0xB04AB0"
 cyan    = "0x4AB0B0"
 white   = "0xD0D0D0"
-
-# BRIGHT (but *not* glowing / neon)
 [colors.bright]
 black   = "0x606060"
 red     = "0xFF6E6E"
