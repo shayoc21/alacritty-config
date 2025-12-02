@@ -1,0 +1,50 @@
+# ~/.config/alacritty/alacritty.toml
+
+[font]
+size = 10
+
+[font.normal]
+family = "Terminus"
+style = "Regular"
+
+[font.bold]
+family = "Terminus"
+style = "Bold"
+
+[font.italic]
+family = "Terminus"
+style = "Italic"
+[colors.primary]
+background = "0x000000"
+foreground = "0xE5E5E5"   # soft light grey, very 90s terminal
+
+[colors.cursor]
+cursor = "0xFFFFFF"
+text = "0x000000"
+
+# NORMAL (muted, old-school terminal tones)
+[colors.normal]
+black   = "0x000000"
+red     = "0xB04A4A"
+green   = "0x4AB04A"
+yellow  = "0xB0B04A"
+blue    = "0x4A6EB0"
+magenta = "0xB04AB0"
+cyan    = "0x4AB0B0"
+white   = "0xD0D0D0"
+
+# BRIGHT (but *not* glowing / neon)
+[colors.bright]
+black   = "0x606060"
+red     = "0xFF6E6E"
+green   = "0x6EFF6E"
+yellow  = "0xFFFF6E"
+blue    = "0x6E8EFF"
+magenta = "0xFF6EFF"
+cyan    = "0x6EFFFF"
+white   = "0xFFFFFF"
+[window.padding]
+x = 3
+y = 3
+
+
